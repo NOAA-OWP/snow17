@@ -156,8 +156,8 @@ contains
     integer :: bmi_status
 
     output_items(1) = 'precip_scf'   ! precip after scf scaling (mm/s)
-    output_items(2) = 'sneqv'        ! snow water equivalent (mm)
-    output_items(3) = 'snowh'        ! snow height (mm)
+    output_items(2) = 'sneqv'        ! snow water equivalent (m)
+    output_items(3) = 'snowh'        ! snow height (m)
     output_items(4) = 'raim'         ! precipitation (liquid) plus snowmelt (mm/s)
 
     names => output_items
@@ -596,10 +596,10 @@ contains
        units = "mm/s"
        bmi_status = BMI_SUCCESS
     case("sneqv")
-       units = "mm"
+       units = "m"
        bmi_status = BMI_SUCCESS
     case("snowh")
-       units = "mm"
+       units = "m"
        bmi_status = BMI_SUCCESS
     case("raim")
        units = "mm/s"
