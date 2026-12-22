@@ -10,7 +10,7 @@ module modelVarType
     ! main model states and flux variable
     real, dimension(:), allocatable    :: sneqv  ! snow water equivalent (m)
     real, dimension(:), allocatable    :: snowh  ! snow height (m)
-    real, dimension(:), allocatable    :: snow   ! snow (?) -- seems same as snowh but used in snow19() (mm)
+    real, dimension(:), allocatable    :: snow   ! new snowfall in timestep, water equivalent, less melt (mm)
     real, dimension(:), allocatable    :: raim   ! rain and melt output (mm/s)
   
     ! other states and carryover variables
